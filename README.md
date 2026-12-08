@@ -4,6 +4,16 @@ A small Windows tray app that saves the image or text on your clipboard to your 
 folder. It's useful when a website's upload dialog wants a file, but all you have is a
 screenshot or some copied text on the clipboard.
 
+## Download
+
+1. Go to the [latest release](https://github.com/Rainnblade/clipboard_to_download/releases/latest)
+   and download `ClipboardToDownload.exe`.
+2. Run it. You don't need to install anything; it runs from wherever you put the file.
+
+Windows may show **"Windows protected your PC"** the first time, because the app isn't
+code-signed. Click **More info → Run anyway**. The full source is in this repository if
+you'd rather [build it yourself](#build).
+
 ## Use
 
 - **Left-click the tray icon** to save what's on the clipboard.
@@ -38,3 +48,12 @@ The output is `bin\ClipboardToDownload.exe`.
 ## Start with Windows
 
 Press `Win+R`, run `shell:startup`, and put a shortcut to `ClipboardToDownload.exe` in that folder.
+
+## Making a release
+
+Push a version tag and GitHub Actions builds the `.exe` and attaches it to a release:
+
+```bash
+git tag v1.0.1
+git push origin v1.0.1
+```
